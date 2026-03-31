@@ -2,8 +2,8 @@ name: Hourly Odds Check
 
 on:
   schedule:
-    - cron: '0 * * * *'  # 매시 정각에 자동으로 실행 (1시간 간격)
-  workflow_dispatch:      # 우리가 원할 때 수동으로도 실행 가능하게 버튼 생성
+    - cron: '0 * * * *'
+  workflow_dispatch:
 
 jobs:
   build:
